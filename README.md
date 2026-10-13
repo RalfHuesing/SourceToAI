@@ -1,5 +1,16 @@
 # SourceToAI – KI-Feed aus .NET-Quellen
 
+> [!WARNING]
+> ### ⚠️ OBSOLET / ARCHIVIERT
+>
+> **Dieses Projekt wird nicht mehr weiterentwickelt und ist archiviert.**
+>
+> Es wurde abgelöst durch **[AiNetCodeNavigator](https://github.com/RalfHuesing/AiNetCodeNavigator)**.
+>
+> **Hintergrund:**
+> Web-KIs, bei denen große Datenmengen manuell hochgeladen werden müssen, sind durch lokal laufende Agenten-Systeme (wie Claude Cowork, Cursor oder Codex) überholt.
+> [AiNetCodeNavigator](https://github.com/RalfHuesing/AiNetCodeNavigator) stellt einen lokalen MCP-Server für interaktive C#-Code-Navigation & .NET-Assembly-Inspektion bereit und erlaubt es, Code bedarfsgerecht und großflächig zu decompilieren und lokalen Agenten direkt per Prompts/Tools zur Verfügung zu stellen.
+
 <img width="1905" height="1128" alt="SourceToAI Übersicht" src="https://github.com/user-attachments/assets/3d85e7d9-36ae-4541-bb38-00cccf4b315e" />
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
